@@ -45,8 +45,9 @@ _High-accuracy number system converter._
 
 ## 📊 GitHub Stats
 
-![Tuan's GitHub stats](https://github-readme-stats.vercel.app/api?username=dangtuann-dev&show_icons=true&theme=radical)
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dangtuann-dev&layout=compact&theme=radical)
+![Tuan's GitHub stats](https://github-readme-stats.vercel.app/api?username=dangtuann-dev&show_icons=true&theme=radical&hide_border=true&count_private=true)
+
+![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=dangtuann-dev&layout=compact&theme=radical&hide_border=true)
 
 ---
 
